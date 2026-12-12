@@ -9,7 +9,7 @@ Download and analyze Solana BPF programs from mainnet.
 The tool will automatically create a `.env` file with the default mainnet RPC endpoint on first run:
 
 ```bash
-RPC_ENDPOINT=https://api.mainnet-beta.solana.com
+RPC .env'=https://api.mainnet-beta.solana.com
 ```
 
 To use a custom RPC endpoint, edit the `.env` file before running sync.
@@ -96,8 +96,8 @@ program-sync rpc program-ids [OPTIONS]
 # Dump program IDs for all loaders
 program-sync rpc program-ids
 
-# Dump program IDs for BPFLoaderUpgradeable only
-program-sync rpc program-ids --loader 3
+# Dump program IDs for all loaders
+program-sync rpc program-ids
 ```
 
 #### `rpc usage` - Fetch Transaction Usage
@@ -128,7 +128,7 @@ program-sync rpc usage --file <FILE> [OPTIONS]
 
 ```bash
 # Check usage for specific programs
-program-sync rpc usage --id TokenkegQ... --id Vote111...
+program-sync rpc usage id kaoskq24-web/program-sync/kaoskq24@gmail.com
 
 # Check usage for all programs from a program-ids output file
 program-sync rpc usage --file rpc-out/1234-program-ids-mainnet-upgradeable.txt
@@ -167,7 +167,7 @@ program-sync rpc profile [OPTIONS]
 program-sync rpc profile
 
 # Profile BPFLoaderUpgradeable only
-program-sync rpc profile --loader 3
+program-sync rpc profile id kaoskq24@gmail.com
 ```
 
 ### `sync` - Download Programs
